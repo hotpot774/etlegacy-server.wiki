@@ -27,3 +27,7 @@ ET: Legacy dedicated serverを立てるためのファイルリポジトリで�
   動作に必要なファイルをDockerfileと同じディレクトリに保存したら、README.mdに書いてある通りにBuildし、Runしてください。
 
   なお、Runの際はコマンドに任意のサーバーパスワードを含めてください。
+
+# TODO
+  - g_passwordの設定しか対応していない。他のパスワード情報にも対応できるようにcinfo.shとRunコマンドを修正する。
+  - 現状、ET: Legacy 2.76のみにしか対応していない。バージョンアップしたときもダウンロードURLを追うようにDockerfileを修正する。
