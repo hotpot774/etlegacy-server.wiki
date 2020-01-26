@@ -14,18 +14,22 @@ ET: Legacy dedicated serverを立てるためのファイルリポジトリで�
 
 3. 動作に必要なファイル
 
-    サーバー設定ファイル。自分のサーバー用に書き換えたものを使用してください。
-    - [etl_server.cfg](https://github.com/etlegacy/etlegacy/blob/master/misc/etmain/etl_server.cfg)
+    - etmainディレクトリとその中に含まれるファイル
 
-    下記のpk3ファイルは、本家ETに含まれているファイルをコピーしてください。
+    ET: Legacyからコピーしてください。**本家ETのものではない**です。Dockerfileと同じディレクトリに保存してください。
+
     - pk0.pk3
     - pk1.pk3
     - pk2.pk3
 
-   これらをDockerfileと同じディレクトリに保存してください。
+    これらのpk3ファイルは、**本家ETからetmainディレクトリ内へコピー**してください。
 
 # どう使うの？
 
   動作に必要なファイルをDockerfileと同じディレクトリに保存したら、README.mdに書いてある通りにBuildし、Runしてください。
 
-  なおRunの際は、コマンドに自身のサーバーのサーバーパスワードを含めてください。Dockerfileやシェルスクリプトには含めないようにしています。
+  なおRunの際は、コマンドに自身のサーバーのサーバーパスワードを含めてください。あえてパスワードはDockerfile内に含めないようにしています。
+
+# その他
+
+  サーバー設定ファイル"etl_server.cfg"はetmainディレクトリ内にあります。
