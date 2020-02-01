@@ -12,11 +12,11 @@ ET: Legacy dedicated serverを立てるためのファイルリポジトリで�
 
     [Get Docker Engine - Community for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 
-3. 動作に必要なファイル
+3. 動作に必要なファイル/ディレクトリ
 
-    - etmainディレクトリとその中に含まれるファイル
+    - etmainディレクトリ
 
-    ET: Legacyからコピーしてください。**本家ETのものではない**です。Dockerfileと同じディレクトリに保存してください。
+    中身を含めてET: Legacyからコピーしてください。**本家ETのものではない**です。
 
     - pk0.pk3
     - pk1.pk3
@@ -26,7 +26,7 @@ ET: Legacy dedicated serverを立てるためのファイルリポジトリで�
 
 # どう使うの？
 
-  動作に必要なファイルをDockerfileと同じディレクトリに保存したら、README.mdに書いてある通りにBuildし、Runしてください。
+  動作に必要なファイル/ディレクトリをDockerfileと同じディレクトリに保存したら、README.mdに書いてある通りにBuildし、Runしてください。
 
   なおRunの際は、コマンドに自身のサーバーのサーバーパスワードを含めてください。あえてパスワードはDockerfile内に含めないようにしています。
 
