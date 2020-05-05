@@ -1,4 +1,4 @@
-Welcome to the etlegacy_server wiki!
+Welcome to the etlegacy-server wiki!
 
 * [[クイックスタート]]
 * [[新しいキャンペーンの作り方]]
